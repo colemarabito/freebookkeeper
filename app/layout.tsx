@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'FreeBookkeeper — Free Small Business Bookkeeping',
-  description: 'Upload bank statements, auto-categorize transactions, generate Schedule C & E tax reports. Free. No signup. Your data stays in your browser.',
+  title: 'OpenBookkeeper — Open Source QuickBooks Alternative',
+  description: 'Upload bank statements (PDF, CSV, OFX), auto-categorize transactions, generate Schedule C & E tax reports. Free. Open source. No signup.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
